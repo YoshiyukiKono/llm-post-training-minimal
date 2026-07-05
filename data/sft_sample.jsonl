@@ -1,0 +1,4 @@
+{"instruction":"Kubernetesとは何ですか？","response":"Kubernetesは、コンテナ化されたアプリケーションのデプロイ、スケーリング、運用を自動化するためのオーケストレーション基盤です。"}
+{"instruction":"LoRAを一言で説明してください。","response":"LoRAは、モデル全体を更新せずに小さな追加パラメータだけを学習する、効率的なファインチューニング手法です。"}
+{"instruction":"SFTとDPOの違いを説明してください。","response":"SFTは理想回答を真似する学習で、DPOは好ましい回答と好ましくない回答の比較から、望ましい出力の確率を高める学習です。"}
+{"instruction":"Rancherの役割は何ですか？","response":"Rancherは複数のKubernetesクラスタを統合的に管理し、認証、権限、監視、アプリケーション配布などを扱いやすくする管理基盤です。"}

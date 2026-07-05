@@ -1,0 +1,17 @@
+model_name: Qwen/Qwen2.5-0.5B-Instruct
+sft_adapter_dir: outputs/sft-qwen-mini
+train_file: data/dpo_sample.jsonl
+output_dir: outputs/dpo-qwen-mini
+num_train_epochs: 1
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 1
+learning_rate: 0.00005
+max_seq_length: 512
+max_prompt_length: 256
+logging_steps: 1
+save_steps: 10
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.05
+beta: 0.1
+use_4bit: false
